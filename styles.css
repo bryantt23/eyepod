@@ -1,3 +1,5 @@
+/* Base styles */
+
 * {
   box-sizing: border-box;
 }
@@ -13,9 +15,10 @@ body {
   background: #fff;
 }
 
+/* Headings and paragraphs */
+
 h1,
-h2,
-h3 {
+h2 {
   line-height: 1.2;
 }
 
@@ -32,37 +35,17 @@ h2 {
   letter-spacing: -0.03em;
 }
 
-h3 {
-  margin: 0 0 12px;
-  font-size: 21px;
-}
-
 p {
   margin: 0 0 20px;
 }
 
-.meet-us,
-.about {
+/* Shared section styles */
+
+.about,
+.meet-us {
   margin-bottom: 80px;
 }
 
-.service {
-  padding: 24px 0;
-  border-bottom: 1px solid #dce5e5;
-}
-
-.service p {
-  max-width: 75ch;
-  margin-bottom: 0;
-}
-
-.contact {
-  display: flex;
-  gap: 48px;
-  align-items: flex-start;
-}
-
-.phoropter,
 .about-description,
 .details,
 .send-message {
@@ -70,6 +53,7 @@ p {
   min-width: 0;
 }
 
+.exterior img,
 .optometrist img {
   display: block;
   width: 100%;
@@ -77,16 +61,13 @@ p {
   border-radius: 16px;
 }
 
-.exterior img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 16px;
-}
+/* About section */
 
 .about-description {
   padding-top: 16px;
 }
+
+/* Owner section */
 
 .meet-us {
   display: flex;
@@ -100,6 +81,14 @@ p {
   flex: 2;
 }
 
+/* Contact section */
+
+.contact {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+}
+
 iframe {
   display: block;
   width: 100%;
@@ -108,6 +97,8 @@ iframe {
   border: 0;
   border-radius: 16px;
 }
+
+/* Form */
 
 .send-message > p {
   margin-bottom: 24px;
@@ -167,14 +158,16 @@ input[type='submit']:hover {
   background: #064f58;
 }
 
+/* Responsive styles */
+
 @media (max-width: 768px) {
   body {
     padding: 32px 20px;
   }
 
   h1 {
-    font-size: 40px;
     margin-bottom: 40px;
+    font-size: 40px;
   }
 
   h2 {
@@ -187,7 +180,6 @@ input[type='submit']:hover {
     gap: 32px;
   }
 
-  .phoropter,
   .about-description,
   .details,
   .send-message {
@@ -198,7 +190,6 @@ input[type='submit']:hover {
     padding-top: 0;
   }
 
-  .services,
   .about {
     margin-bottom: 48px;
   }

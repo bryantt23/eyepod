@@ -1,3 +1,5 @@
+/* Base styles */
+
 * {
   box-sizing: border-box;
 }
@@ -13,9 +15,10 @@ body {
   background: #fff;
 }
 
+/* Headings and paragraphs */
+
 h1,
-h2,
-h3 {
+h2 {
   line-height: 1.2;
 }
 
@@ -32,38 +35,17 @@ h2 {
   letter-spacing: -0.03em;
 }
 
-h3 {
-  margin: 0 0 12px;
-  font-size: 21px;
-}
-
 p {
   margin: 0 0 20px;
 }
 
-.services,
-.about {
+/* Shared section styles */
+
+.about,
+.meet-us {
   margin-bottom: 80px;
 }
 
-.service {
-  padding: 24px 0;
-  border-bottom: 1px solid #dce5e5;
-}
-
-.service p {
-  max-width: 75ch;
-  margin-bottom: 0;
-}
-
-.about,
-.contact {
-  display: flex;
-  gap: 48px;
-  align-items: flex-start;
-}
-
-.phoropter,
 .about-description,
 .details,
 .send-message {
@@ -71,15 +53,43 @@ p {
   min-width: 0;
 }
 
-.phoropter img {
+.exterior img,
+.optometrist img {
   display: block;
   width: 100%;
   height: auto;
   border-radius: 16px;
 }
 
+/* About section */
+
 .about-description {
-  padding-top: 16px;
+  padding-top: 32px;
+}
+
+/* Owner section */
+
+.meet-us {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+.optometrist {
+  flex: 1;
+}
+
+.welcome-text {
+  flex: 2;
+  min-width: 0;
+}
+
+/* Contact section */
+
+.contact {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
 }
 
 iframe {
@@ -90,6 +100,8 @@ iframe {
   border: 0;
   border-radius: 16px;
 }
+
+/* Form */
 
 .send-message > p {
   margin-bottom: 24px;
@@ -149,27 +161,28 @@ input[type='submit']:hover {
   background: #064f58;
 }
 
+/* Responsive styles */
+
 @media (max-width: 768px) {
   body {
     padding: 32px 20px;
   }
 
   h1 {
-    font-size: 40px;
     margin-bottom: 40px;
+    font-size: 40px;
   }
 
   h2 {
     font-size: 30px;
   }
 
-  .about,
+  .meet-us,
   .contact {
     flex-direction: column;
     gap: 32px;
   }
 
-  .phoropter,
   .about-description,
   .details,
   .send-message {
@@ -177,15 +190,30 @@ input[type='submit']:hover {
   }
 
   .about-description {
-    padding-top: 0;
+    padding-top: 24px;
   }
 
-  .services,
+  .meet-us {
+    margin-bottom: 48px;
+  }
+
   .about {
     margin-bottom: 48px;
   }
 
   iframe {
     height: 300px;
+  }
+
+  .optometrist {
+    flex: none;
+    width: 100%;
+    max-width: 280px;
+    align-self: center;
+  }
+
+  .welcome-text {
+    flex: none;
+    width: 100%;
   }
 }

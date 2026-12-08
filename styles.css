@@ -41,7 +41,7 @@ p {
   margin: 0 0 20px;
 }
 
-.services,
+.meet-us,
 .about {
   margin-bottom: 80px;
 }
@@ -56,7 +56,6 @@ p {
   margin-bottom: 0;
 }
 
-.about,
 .contact {
   display: flex;
   gap: 48px;
@@ -71,7 +70,14 @@ p {
   min-width: 0;
 }
 
-.phoropter img {
+.optometrist img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.exterior img {
   display: block;
   width: 100%;
   height: auto;
@@ -80,6 +86,18 @@ p {
 
 .about-description {
   padding-top: 16px;
+}
+
+.meet-us {
+  display: flex;
+}
+
+.optometrist {
+  flex: 1;
+}
+
+.welcome-text {
+  flex: 2;
 }
 
 iframe {
@@ -163,7 +181,7 @@ input[type='submit']:hover {
     font-size: 30px;
   }
 
-  .about,
+  .meet-us,
   .contact {
     flex-direction: column;
     gap: 32px;

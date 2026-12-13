@@ -25,7 +25,7 @@ h3 {
 
 h1 {
   max-width: 800px;
-  margin: 0 0 64px;
+  margin: 0 0 24px;
   font-size: 56px;
   letter-spacing: -0.04em;
 }
@@ -111,6 +111,26 @@ iframe {
   border-radius: 16px;
 }
 
+.book-button {
+  display: inline-block;
+  margin-bottom: 32px;
+  padding: 12px 24px;
+  color: white;
+  background: #086773;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.book-button:hover {
+  background: #064f58;
+}
+
+.book-button:focus-visible {
+  outline: 3px solid #087f8c;
+  outline-offset: 3px;
+}
+
 /* Responsive styles */
 
 @media (max-width: 768px) {
@@ -119,7 +139,6 @@ iframe {
   }
 
   h1 {
-    margin-bottom: 40px;
     font-size: 40px;
   }
 

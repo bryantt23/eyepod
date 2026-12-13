@@ -103,6 +103,10 @@ p {
   min-width: 0;
 }
 
+.details a {
+  overflow-wrap: anywhere;
+}
+
 iframe {
   display: block;
   width: 100%;

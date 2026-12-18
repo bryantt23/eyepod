@@ -135,6 +135,22 @@ iframe {
   outline-offset: 3px;
 }
 
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.social-links svg {
+  flex-shrink: 0;
+}
+
 /* Responsive styles */
 
 @media (max-width: 768px) {
